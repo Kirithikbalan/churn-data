@@ -12,8 +12,8 @@ The notebook covers the full data science lifecycle:
 
 ##  Key Results
 Primary File: `data-analysis.ipynb` (791 lines)
-Model Accuracy: [Insert Accuracy % here]
-Top Drivers: [Insert Top 1-2 Churn Factors here]
+Model Accuracy: [0.20%]
+
 
 ##  How to Run
 1. Clone the repository:
